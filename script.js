@@ -75,7 +75,7 @@ const process = [
 
 const team = [
   { name: "Pramodkumar S V", role: "DevOps Engineer", bio: "A former network administrator turned DevOps engineer. Owns infrastructure, CI/CD, security and reliability across our products.", links: { LinkedIn: "https://www.linkedin.com/in/pramodkumar-s-vagannanavar" } },
-  { name: "Pavankumar", role: "Frontend Developer", bio: "Builds the user interfaces of Assetly and SchoolStack with a focus on speed, usability and clean design.", links: { LinkedIn: "https://www.linkedin.com/in/pavan-kumar-vel" } },
+  { name: "Pavankumar", role: "Full Stack Developer", bio: "Builds Assetly and SchoolStack across the front end and back end, with a focus on speed, usability and clean design.", links: { LinkedIn: "https://www.linkedin.com/in/pavan-kumar-vel" } },
   { name: "Harish Rao V", role: "Full Stack Developer", bio: "Software engineer focused on web applications, cloud solutions and machine learning integrations, building scalable, high-performance systems and automating processes.", links: { LinkedIn: "https://www.linkedin.com/in/harish-rao-722a67236" } },
   { name: "Abantika Samanta", role: "Frontend Developer", bio: "Frontend developer who builds clean, responsive and user-friendly interfaces, with an eye for detail and a love of good design.", links: { LinkedIn: "https://www.linkedin.com/in/abantika-samanta/" } },
   { name: "Safir Ahamed T", role: "Full Stack Developer", bio: "Full stack web developer who builds user-friendly front ends and solid back-end solutions, delivering scalable applications and great web experiences.", links: { LinkedIn: "https://www.linkedin.com/in/safir-ahamed-0a15a5210" } },
