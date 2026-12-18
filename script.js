@@ -76,6 +76,17 @@ const process = [
 const team = [
   { name: "Pramodkumar S V", role: "DevOps Engineer · Co-founder", bio: "A former network administrator turned DevOps engineer. Owns infrastructure, CI/CD, security and reliability across our products.", links: { LinkedIn: "https://www.linkedin.com/in/pramodkumar-s-vagannanavar" } },
   { name: "Pavankumar", role: "Frontend Developer · Co-founder", bio: "Builds the user interfaces of Assetly and SchoolStack with a focus on speed, usability and clean design.", links: { LinkedIn: "https://www.linkedin.com/in/pavan-kumar-vel" } },
+  { name: "Harish Rao V", role: "Full Stack Developer", skills: ["Python", "React", "Node JS"], links: { LinkedIn: "https://www.linkedin.com/in/harish-rao-722a67236" } },
+  { name: "Abantika Samanta", role: "Frontend Developer", skills: ["Vue", "React"], links: { LinkedIn: "https://www.linkedin.com/in/abantika-samanta/" } },
+  { name: "Safir Ahamed T", role: "Full Stack Developer", skills: ["React JS", "Node JS", "PostgreSQL", "Python (basic)", "Flutter (basic)"], links: { LinkedIn: "https://www.linkedin.com/in/safir-ahamed-0a15a5210" } },
+];
+
+const livhoodServices = [
+  { icon: "🔐", title: "Auth Service", text: "Handles sign-in and access for the Livhood platform as its own independent service." },
+  { icon: "👤", title: "Profile Service", text: "Manages user profiles and their details, separate from authentication." },
+  { icon: "🧭", title: "Management Service", text: "Backend service for the platform's management functions." },
+  { icon: "⚙️", title: "Operations Service", text: "Backend service for day-to-day operational workflows." },
+  { icon: "🖥️", title: "Livhood UI", text: "The web front end that brings all the Livhood services together for users." },
 ];
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -91,6 +102,7 @@ $("security-grid").innerHTML = security.map(iconCard).join("");
 $("why-grid").innerHTML = why.map(iconCard).join("");
 $("school-modules").innerHTML = schoolModules.map(iconCard).join("");
 $("school-highlights").innerHTML = schoolHighlights.map(iconCard).join("");
+$("livhood-grid").innerHTML = livhoodServices.map(iconCard).join("");
 
 $("steps").innerHTML = steps.map(stepItem).join("");
 $("process-steps").innerHTML = process.map(stepItem).join("");
@@ -107,7 +119,8 @@ $("team-grid").innerHTML = team.map((m) => `
     <div class="avatar">${esc(m.name.split(" ").map((p) => p[0]).join("").slice(0, 2))}</div>
     <h3>${esc(m.name)}</h3>
     <p class="role">${esc(m.role)}</p>
-    <p>${esc(m.bio)}</p>
+    ${m.bio ? `<p>${esc(m.bio)}</p>` : ""}
+    ${m.skills ? `<div class="skills">${m.skills.map((s) => `<span>${esc(s)}</span>`).join("")}</div>` : ""}
     <div class="links">${Object.entries(m.links).map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener noreferrer">${esc(k)}</a>`).join("")}</div>
   </article>`).join("");
 
