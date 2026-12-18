@@ -82,12 +82,16 @@ const team = [
 ];
 
 const livhoodServices = [
-  { icon: "🔐", title: "Auth Service", text: "Handles sign-in and access for the Livhood platform as its own independent service." },
-  { icon: "👤", title: "Profile Service", text: "Manages user profiles and their details, separate from authentication." },
-  { icon: "🧭", title: "Management Service", text: "Backend service for the platform's management functions." },
-  { icon: "⚙️", title: "Operations Service", text: "Backend service for day-to-day operational workflows." },
-  { icon: "🖥️", title: "Livhood UI", text: "The web front end that brings all the Livhood services together for users." },
+  { icon: "🔐", title: "Auth Service", text: "Identity and sessions: mobile and email sign-in, OTP, optional passwords and access and refresh tokens signed with RS256." },
+  { icon: "👤", title: "Profile Service", text: "Owns each user's personal profile, profile image reference, addresses and identity documents." },
+  { icon: "🧭", title: "Management Service", text: "Workspaces, properties, members, roles and permissions, with property-level access control." },
+  { icon: "⚙️", title: "Operations Service", text: "The day-to-day operations engine for PG, hotel and apartment businesses, with rent payments and billing." },
+  { icon: "🖥️", title: "Livhood UI", text: "A React web app that brings the services together, with workspace switching and a module per business type." },
+  { icon: "🧱", title: "Independent by design", text: "Each service owns its own database and talks to the others over internal APIs, so parts can be scaled separately." },
 ];
+
+const livhoodSuites = ["PG & Hostels", "Hotels", "Apartments", "Villas", "Gym", "Co-working", "Classes", "Daycare", "Meals", "Rent payments"];
+const livhoodTech = ["React", "Vite", "Redux Toolkit", "Python", "FastAPI", "PostgreSQL 17", "SQLAlchemy", "Alembic", "Pydantic", "JWT (RS256)", "Argon2id", "Vercel"];
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const $ = (id) => document.getElementById(id);
@@ -103,6 +107,8 @@ $("why-grid").innerHTML = why.map(iconCard).join("");
 $("school-modules").innerHTML = schoolModules.map(iconCard).join("");
 $("school-highlights").innerHTML = schoolHighlights.map(iconCard).join("");
 $("livhood-grid").innerHTML = livhoodServices.map(iconCard).join("");
+$("livhood-suites").innerHTML = tagList(livhoodSuites);
+$("livhood-tech").innerHTML = tagList(livhoodTech);
 
 $("steps").innerHTML = steps.map(stepItem).join("");
 $("process-steps").innerHTML = process.map(stepItem).join("");
