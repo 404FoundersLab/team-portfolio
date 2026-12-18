@@ -246,3 +246,10 @@ nav a.nav-cta:hover { color: #fff; transform: translateY(-1px); }
 .t6 { background: linear-gradient(135deg, #8b5cf6, #db2777); }
 .mock.school .chart u { background: linear-gradient(180deg, #f97316, #db2777); }
 .slide:not(.active) .chart u { animation: none; }
+.t7 { background: linear-gradient(135deg, #059669, #10b981); }
+.t8 { background: linear-gradient(135deg, #0ea5e9, #059669); }
+.t9 { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+.mock.livhood .mock-side { background: #ecfdf5; }
+.mock.livhood .mock-side b { background: #a7f3d0; }
+.mock.livhood .mock-side b:first-child { background: #059669; }
+.mock.livhood .chart u { background: linear-gradient(180deg, #0ea5e9, #059669); }

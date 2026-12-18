@@ -76,9 +76,9 @@ const process = [
 const team = [
   { name: "Pramodkumar S V", role: "DevOps Engineer · Co-founder", bio: "A former network administrator turned DevOps engineer. Owns infrastructure, CI/CD, security and reliability across our products.", links: { LinkedIn: "https://www.linkedin.com/in/pramodkumar-s-vagannanavar" } },
   { name: "Pavankumar", role: "Frontend Developer · Co-founder", bio: "Builds the user interfaces of Assetly and SchoolStack with a focus on speed, usability and clean design.", links: { LinkedIn: "https://www.linkedin.com/in/pavan-kumar-vel" } },
-  { name: "Harish Rao V", role: "Full Stack Developer", skills: ["Python", "React", "Node JS"], links: { LinkedIn: "https://www.linkedin.com/in/harish-rao-722a67236" } },
-  { name: "Abantika Samanta", role: "Frontend Developer", skills: ["Vue", "React"], links: { LinkedIn: "https://www.linkedin.com/in/abantika-samanta/" } },
-  { name: "Safir Ahamed T", role: "Full Stack Developer", skills: ["React JS", "Node JS", "PostgreSQL", "Python (basic)", "Flutter (basic)"], links: { LinkedIn: "https://www.linkedin.com/in/safir-ahamed-0a15a5210" } },
+  { name: "Harish Rao V", role: "Full Stack Developer", bio: "Builds end-to-end features across the front end and back end, working in Python, React and Node JS.", skills: ["Python", "React", "Node JS"], links: { LinkedIn: "https://www.linkedin.com/in/harish-rao-722a67236" } },
+  { name: "Abantika Samanta", role: "Frontend Developer", bio: "Crafts responsive, user-friendly interfaces with Vue and React.", skills: ["Vue", "React"], links: { LinkedIn: "https://www.linkedin.com/in/abantika-samanta/" } },
+  { name: "Safir Ahamed T", role: "Full Stack Developer", bio: "Builds the Livhood platform, from its backend services to its web interface, using React, Node JS and PostgreSQL.", skills: ["React JS", "Node JS", "PostgreSQL", "Python (basic)", "Flutter (basic)"], links: { LinkedIn: "https://www.linkedin.com/in/safir-ahamed-0a15a5210" } },
 ];
 
 const livhoodServices = [
