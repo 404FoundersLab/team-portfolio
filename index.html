@@ -8,7 +8,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#0b1020">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
   <!-- Shared logo symbol -->
@@ -42,6 +42,7 @@
           <a href="#assetly"><strong>Assetly</strong><small>IT asset, HR &amp; finance</small></a>
           <a href="#schoolstack"><strong>SchoolStack</strong><small>School management</small></a>
           <a href="#livhood"><strong>Livhood</strong><small>Property operations</small></a>
+          <a href="#resortdesk"><strong>ResortDesk CRM</strong><small>Resort sales CRM</small></a>
         </div>
       </div>
       <a href="#why">Why us</a>
@@ -60,13 +61,13 @@
         <div class="hero-copy">
           <span class="pill">&#10024; Product studio &middot; 404FoundersLab</span>
           <h1>We build software that <span class="grad">runs your organisation.</span></h1>
-          <p class="hero-sub">Two founders, three products. <strong>Assetly</strong> manages IT assets, people and costs. <strong>SchoolStack</strong> runs admissions, academics, fees and transport for schools. <strong>Livhood</strong> runs PG, hotel and apartment operations.</p>
+          <p class="hero-sub">Two founders, four products. <strong>Assetly</strong> manages IT assets, people and costs. <strong>SchoolStack</strong> runs admissions, academics, fees and transport for schools. <strong>Livhood</strong> runs PG, hotel           and apartment operations. <strong>ResortDesk CRM</strong> turns resort enquiries into bookings.</p>
           <div class="hero-actions">
             <a href="#products" class="btn btn-light">Explore our products</a>
             <a href="#contact" class="btn btn-outline">Request a demo</a>
           </div>
           <div class="stats">
-            <div><strong data-count="3">0</strong><span>Products</span></div>
+            <div><strong data-count="4">0</strong><span>Products</span></div>
             <div><strong data-count="5">0</strong><span>Team members</span></div>
             <div><strong data-count="12">0</strong><span>User roles in SchoolStack</span></div>
             <div><strong data-count="3">0</strong><span>Modules in Assetly</span></div>
@@ -77,6 +78,7 @@
             <button type="button" class="showcase-tab active" role="tab" aria-selected="true" data-slide="0">Assetly</button>
             <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-slide="1">SchoolStack</button>
             <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-slide="2">Livhood</button>
+            <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-slide="3">ResortDesk</button>
           </div>
           <div class="slides">
             <div class="slide active" data-slide="0" aria-hidden="false">
@@ -142,8 +144,29 @@
               <div class="float f2">&#128273; Roles &amp; permissions</div>
               <div class="float f3">&#128176; Rent &amp; billing</div>
             </div>
+            <div class="slide" data-slide="3" aria-hidden="true">
+              <div class="mock resort">
+                <div class="mock-bar"><i></i><i></i><i></i><span>ResortDesk CRM &middot; Illustrative preview</span></div>
+                <div class="mock-body">
+                  <div class="mock-side"><b></b><b></b><b></b><b></b><b></b></div>
+                  <div class="mock-main">
+                    <div class="tiles">
+                      <div class="tile t10"><small>New enquiries</small><strong>58</strong></div>
+                      <div class="tile t11"><small>Due today</small><strong>14</strong></div>
+                      <div class="tile t12"><small>Booked</small><strong>21</strong></div>
+                    </div>
+                    <div class="chart">
+                      <u class="h3"></u><u class="h5"></u><u class="h4"></u><u class="h6"></u><u class="h7"></u><u class="h5"></u><u class="h6"></u>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="float f1">&#128222; Call &amp; WhatsApp</div>
+              <div class="float f2">&#128197; Follow-up board</div>
+              <div class="float f3">&#128202; Excel import</div>
+            </div>
           </div>
-          <div class="showcase-dots" aria-hidden="true"><i class="active"></i><i></i><i></i></div>
+          <div class="showcase-dots" aria-hidden="true"><i class="active"></i><i></i><i></i><i></i></div>
         </div>
       </div>
     </section>
@@ -155,7 +178,7 @@
     <!-- PRODUCTS OVERVIEW -->
     <section id="products" class="section">
       <p class="eyebrow">Our products</p>
-      <h2>Three platforms. One team.</h2>
+      <h2>Four products. One team.</h2>
       <p class="lead">We design, build, deploy and operate our products end to end, so what we ship is secure, reliable and easy to use.</p>
       <div class="product-grid">
         <article class="product reveal">
@@ -172,6 +195,7 @@
               <li>Multi-tenant, role-based, audited</li>
             </ul>
             <a href="#assetly" class="btn">See Assetly</a>
+            <a href="https://assetly-web.vercel.app/" class="btn" target="_blank" rel="noopener noreferrer">Try the demo</a>
           </div>
         </article>
         <article class="product reveal">
@@ -206,6 +230,22 @@
             <a href="#livhood" class="btn">See Livhood</a>
           </div>
         </article>
+        <article class="product reveal">
+          <div class="product-head p-resort">
+            <span class="product-icon">&#127965;&#65039;</span>
+            <h3>ResortDesk CRM</h3>
+            <p>Sales CRM for resort teams</p>
+          </div>
+          <div class="product-body">
+            <ul class="ticks">
+              <li>Enquiries from Excel, calls and WhatsApp</li>
+              <li>Today board for overdue and due follow-ups</li>
+              <li>Pipeline from New to Booked or Lost</li>
+              <li>One-tap call, WhatsApp and notes</li>
+            </ul>
+            <a href="#resortdesk" class="btn">See ResortDesk CRM</a>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -221,6 +261,7 @@
       <p class="eyebrow">Product 01</p>
       <h2>Assetly</h2>
       <p class="lead">IT teams often track laptops in spreadsheets, employees in an HR tool and costs in finance software, so nothing lines up. Assetly brings asset management, HR and finance into one platform built for IT companies.</p>
+      <p class="demo-cta"><a href="https://assetly-web.vercel.app/" class="btn" target="_blank" rel="noopener noreferrer">Explore the live Assetly demo &#8599;</a></p>
       <div class="grid three" id="modules-grid"></div>
     </section>
 
@@ -272,6 +313,16 @@
       <div class="tech" id="livhood-tech"></div>
     </section>
 
+    <!-- RESORTDESK CRM -->
+    <section id="resortdesk" class="section band-resort">
+      <p class="eyebrow">Product 04</p>
+      <h2>ResortDesk CRM</h2>
+      <p class="lead">Resort sales teams juggle enquiries from spreadsheets, phone calls and WhatsApp chats, and follow-ups slip through. ResortDesk CRM puts every lead in one register with a clear daily list of who to contact next.</p>
+      <div class="grid three" id="resort-grid"></div>
+      <h3 class="subhead">Technology behind ResortDesk CRM</h3>
+      <div class="tech" id="resort-tech"></div>
+    </section>
+
     <!-- PROCESS -->
     <section id="process" class="section">
       <p class="eyebrow">How we work</p>
@@ -283,7 +334,7 @@
     <section id="team" class="section alt">
       <p class="eyebrow">The team</p>
       <h2>Meet 404FoundersLab</h2>
-      <p class="lead">Two founders and a growing team of developers building Assetly, SchoolStack and Livhood.</p>
+      <p class="lead">Two founders and a growing team of developers building Assetly, SchoolStack, Livhood and ResortDesk CRM.</p>
       <div class="grid team" id="team-grid"></div>
     </section>
 
@@ -292,7 +343,7 @@
       <p class="eyebrow">FAQ</p>
       <h2>Questions we often hear</h2>
       <div class="faq">
-        <details class="reveal"><summary>What does 404FoundersLab do?</summary><p>We are a product studio. We build, deploy and operate our own software platforms, currently Assetly, SchoolStack and Livhood.</p></details>
+        <details class="reveal"><summary>What does 404FoundersLab do?</summary><p>We are a product studio. We build, deploy and operate our own software platforms, currently Assetly, SchoolStack, Livhood and ResortDesk CRM.</p></details>
         <details class="reveal"><summary>Can each client's data be kept separate?</summary><p>Yes. Both platforms are multi-tenant. Assetly isolates tenants with row-level security and can use a dedicated database per client. SchoolStack separates enterprises and schools.</p></details>
         <details class="reveal"><summary>Who is Assetly for?</summary><p>IT companies that need one place for devices, the people who hold them and the costs behind them.</p></details>
         <details class="reveal"><summary>Who is SchoolStack for?</summary><p>Single schools and school groups that want admissions, academics, fees, transport and notices in one system.</p></details>
@@ -334,11 +385,12 @@
         <a href="#assetly">Assetly</a>
         <a href="#schoolstack">SchoolStack</a>
         <a href="#livhood">Livhood</a>
+        <a href="#resortdesk">ResortDesk CRM</a>
         <a href="#team">Team</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
-    <p>&copy; <span id="year"></span> 404FoundersLab. Assetly, SchoolStack and Livhood are products of 404FoundersLab.</p>
+    <p>&copy; <span id="year"></span> 404FoundersLab. Assetly, SchoolStack, Livhood and ResortDesk CRM are products of 404FoundersLab.</p>
   </footer>
 
   <a href="#top" class="to-top" aria-label="Back to top">&#8593;</a>

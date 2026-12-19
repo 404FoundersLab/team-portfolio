@@ -93,6 +93,17 @@ const livhoodServices = [
 const livhoodSuites = ["PG & Hostels", "Hotels", "Apartments", "Villas", "Gym", "Co-working", "Classes", "Daycare", "Meals", "Rent payments"];
 const livhoodTech = ["React", "Vite", "Redux Toolkit", "Python", "FastAPI", "PostgreSQL 17", "SQLAlchemy", "Alembic", "Pydantic", "JWT (RS256)", "Argon2id", "Vercel"];
 
+const resortFeatures = [
+  { icon: "📅", title: "Today board", text: "Overdue and due-today follow-ups in one view, so the team always knows who to contact next." },
+  { icon: "📋", title: "Lead register", text: "Search every enquiry and filter by pipeline status." },
+  { icon: "🔀", title: "Sales pipeline", text: "Move leads from New to Contacted, Quotation sent and then Booked or Lost." },
+  { icon: "➕", title: "Quick add enquiry", text: "Save a lead with just a phone number and tag the source as Call or WhatsApp." },
+  { icon: "📥", title: "Excel import", text: "Upload an .xlsx file with phone, name and notes. Duplicate numbers are skipped automatically." },
+  { icon: "📞", title: "Lead actions", text: "Call or WhatsApp straight from the lead, add notes and schedule the next follow-up." },
+];
+
+const resortTech = ["React 19", "TypeScript", "Vite", "date-fns", "Lucide", "SheetJS (xlsx)", "oxlint"];
+
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const $ = (id) => document.getElementById(id);
 
@@ -109,6 +120,8 @@ $("school-highlights").innerHTML = schoolHighlights.map(iconCard).join("");
 $("livhood-grid").innerHTML = livhoodServices.map(iconCard).join("");
 $("livhood-suites").innerHTML = tagList(livhoodSuites);
 $("livhood-tech").innerHTML = tagList(livhoodTech);
+$("resort-grid").innerHTML = resortFeatures.map(iconCard).join("");
+$("resort-tech").innerHTML = tagList(resortTech);
 
 $("steps").innerHTML = steps.map(stepItem).join("");
 $("process-steps").innerHTML = process.map(stepItem).join("");

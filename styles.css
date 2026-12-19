@@ -105,11 +105,16 @@ nav a.nav-cta:hover { color: #fff; transform: translateY(-1px); }
 .lead { text-align: center; max-width: 760px; margin: 0 auto 3rem; color: var(--muted); font-size: 1.08rem; }
 .subhead { text-align: center; margin: 3rem 0 1.2rem; font-size: 1.3rem; }
 
-.band-assetly, .band-school, .band-livhood { position: relative; max-width: none; padding-top: 5.5rem; }
+.band-assetly, .band-school, .band-livhood, .band-resort { position: relative; max-width: none; padding-top: 5.5rem; }
+.band-resort { background: linear-gradient(180deg, #ecfeff, #fff 60%); }
+.band-resort .eyebrow { color: #0891b2; }
+.p-resort { background: linear-gradient(135deg, #0891b2, #6366f1); }
+.demo-cta { margin: 1.2rem auto 2rem; text-align: center; }
+.product-body .btn + .btn { margin-left: .5rem; }
 .band-assetly { background: linear-gradient(180deg, #eef2ff, #fff 60%); }
 .band-school { background: linear-gradient(180deg, #fdf2f8, #fff 60%); }
 .band-livhood { background: linear-gradient(180deg, #ecfdf5, #fff 60%); }
-.band-assetly > *, .band-school > *, .band-livhood > * { max-width: 1200px; margin-left: auto; margin-right: auto; }
+.band-assetly > *, .band-school > *, .band-livhood > *, .band-resort > * { max-width: 1200px; margin-left: auto; margin-right: auto; }
 .band-school .eyebrow { color: var(--pink); }
 .band-livhood .eyebrow { color: #059669; }
 .p-livhood { background: linear-gradient(135deg, #059669, #0ea5e9); }
@@ -249,6 +254,13 @@ nav a.nav-cta:hover { color: #fff; transform: translateY(-1px); }
 .t7 { background: linear-gradient(135deg, #059669, #10b981); }
 .t8 { background: linear-gradient(135deg, #0ea5e9, #059669); }
 .t9 { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+.t10 { background: linear-gradient(135deg, #0891b2, #22d3ee); }
+.t11 { background: linear-gradient(135deg, #f59e0b, #ef4444); }
+.t12 { background: linear-gradient(135deg, #10b981, #0891b2); }
+.mock.resort .mock-side { background: #ecfeff; }
+.mock.resort .mock-side b { background: #a5f3fc; }
+.mock.resort .mock-side b:first-child { background: #0891b2; }
+.mock.resort .chart u { background: linear-gradient(180deg, #6366f1, #0891b2); }
 .mock.livhood .mock-side { background: #ecfdf5; }
 .mock.livhood .mock-side b { background: #a7f3d0; }
 .mock.livhood .mock-side b:first-child { background: #059669; }
