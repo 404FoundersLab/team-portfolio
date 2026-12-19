@@ -110,7 +110,6 @@ nav a.nav-cta:hover { color: #fff; transform: translateY(-1px); }
 .band-resort .eyebrow { color: #0891b2; }
 .p-resort { background: linear-gradient(135deg, #0891b2, #6366f1); }
 .demo-cta { margin: 1.2rem auto 2rem; text-align: center; }
-.product-body .btn + .btn { margin-left: .5rem; }
 .band-assetly { background: linear-gradient(180deg, #eef2ff, #fff 60%); }
 .band-school { background: linear-gradient(180deg, #fdf2f8, #fff 60%); }
 .band-livhood { background: linear-gradient(180deg, #ecfdf5, #fff 60%); }
@@ -136,8 +135,9 @@ nav a.nav-cta:hover { color: #fff; transform: translateY(-1px); }
 .icon { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; margin-bottom: 1rem; background: linear-gradient(135deg, #eef2ff, #fae8ff); }
 
 /* products overview */
-.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2rem; }
-.product { border-radius: 22px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(15,23,42,.12); transition: transform .3s; }
+.product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+@media (max-width: 760px) { .product-grid { grid-template-columns: 1fr; } }
+.product { display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: #fff; box-shadow: 0 14px 40px rgba(15,23,42,.12); transition: transform .3s; }
 .product:hover { transform: translateY(-8px); }
 .product-head { color: #fff; padding: 2.2rem 2rem; position: relative; overflow: hidden; }
 .product-head::after { content: ""; position: absolute; right: -40px; top: -40px; width: 180px; height: 180px; border-radius: 50%; background: rgba(255,255,255,.14); }
@@ -146,7 +146,9 @@ nav a.nav-cta:hover { color: #fff; transform: translateY(-1px); }
 .product-icon { font-size: 2.2rem; display: block; margin-bottom: .6rem; }
 .product-head h3 { font-size: 1.8rem; }
 .product-head p { opacity: .9; }
-.product-body { padding: 1.8rem 2rem 2.2rem; }
+.product-body { padding: 1.8rem 2rem 2.2rem; display: flex; flex-direction: column; flex: 1; }
+.product-body > .btn { align-self: flex-start; margin-top: auto; }
+.product-body .btn-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: auto; }
 .ticks { list-style: none; margin-bottom: 1.6rem; }
 .ticks li { padding-left: 1.7rem; position: relative; margin: .55rem 0; color: #334155; }
 .ticks li::before { content: "\2713"; position: absolute; left: 0; color: #16a34a; font-weight: 800; }
