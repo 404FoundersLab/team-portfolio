@@ -120,7 +120,8 @@ nav a.nav-cta:hover { color: #fff; transform: translateY(-1px); }
 .p-livhood { background: linear-gradient(135deg, #059669, #0ea5e9); }
 .skills { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; margin-top: .8rem; }
 .skills span { background: #eef2ff; color: var(--primary); font-size: .78rem; font-weight: 600; padding: .2rem .65rem; border-radius: 999px; }
-.grid.team { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.grid.team { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; }
+.grid.team .person { flex: 0 1 260px; }
 
 .grid { display: grid; gap: 1.5rem; }
 .grid.three { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
